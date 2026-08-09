@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMP Negeri 2 Pangururan - Resmi Kelas VIII C</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Menghubungkan ke file CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING PRELOADER -->
+  <div id="loading-screen">
+    <div class="loader-box">
+      <div class="loader-logo">VIII C<span>.</span></div>
+      <div class="loader-bar-container">
+        <div class="loader-bar" id="loader-progress"></div>
+      </div>
+      <div class="loader-text">Sinergi & Inovasi</div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE CUSTOM CURSOR -->
+  <div class="custom-cursor" id="cursor-dot"></div>
+  <div class="custom-cursor-ring" id="cursor-ring"></div>
+
+  <!-- INTERACTIVE PARTICLE CANVAS -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- DYNAMIC GRADIENT GLOW -->
+  <div class="animated-grad-bg"></div>
+
+  <!-- STICKY NAVBAR -->
+  <header id="main-header">
+    <div class="nav-container">
+      <a href="#hero" class="logo-text magnetic">
+        <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <span>VIII C</span>
+      </a>
+
+      <button class="burger" id="menu-burger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-wrapper">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> Beranda</a></li>
+          <li><a href="#galeri" class="nav-link"><i class="fa-solid fa-images"></i> Galeri</a></li>
+          <li><a href="#profil" class="nav-link"><i class="fa-solid fa-user-group"></i> Profil</a></li>
+          <li><a href="#visimisi" class="nav-link"><i class="fa-solid fa-compass"></i> Visi & Misi</a></li>
+          <li><a href="#struktur" class="nav-link"><i class="fa-solid fa-sitemap"></i> Struktur</a></li>
+          <li><a href="#guru" class="nav-link"><i class="fa-solid fa-chalkboard-user"></i> Guru</a></li>
+          <li><a href="#siswa" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Siswa</a></li>
+          <li><a href="#kontak" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero-sec">
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <i class="fa-solid fa-graduation-cap"></i> SMP Negeri 2 Pangururan
+      </div>
+      <h1 class="hero-title reveal">
+        <span>Kreatif, Unggul & Berkarakter</span>
+      </h1>
+      <div class="hero-subtitle reveal">
+        <span id="typing-text"></span>
+      </div>
+      <p class="hero-desc reveal">
+        Website resmi Kelas VIII C SMP Negeri 2 Pangururan sebagai media informasi kelas, profil sekolah, dan pengenalan guru mata pelajaran.
+      </p>
+      <div class="btn-container justify-center reveal" style="justify-content: center;">
+  <a href="#profil" class="btn-premium btn-primary magnetic" id="btn-explore">
+    Jelajahi Kelas <i class="fa-solid fa-arrow-right"></i>
+  </a>
+  <a href="#guru" class="btn-premium btn-secondary magnetic" id="btn-guru">
+    Lihat Guru <i class="fa-solid fa-users"></i>
+  </a>
+  <a href="#siswa" class="btn-premium btn-secondary magnetic" id="btn-siswa">
+    Lihat Siswa <i class="fa-solid fa-graduation-cap"></i>
+  </a>
+</div>
+    </div>
+  </section>
+
+  <!-- SECTION GALERI / CAROUSEL -->
+  <section id="galeri" class="galeri-section">
+    <div class="container">
+      <div class="section-header text-center reveal" style="text-align: center; margin-bottom: 2rem;">
+        <span class="section-badge">Dokumentasi</span>
+        <h2 class="section-title">Galeri Kelas VIII C</h2>
+      </div>
+
+      <div class="card-slider-wrapper reveal">
+        <div class="card-slider-track" id="cardTrack">
+          
+          <div class="card-slide active">
+            <img src="images/1.jpeg" alt="Foto Kelas 1">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-graduation-cap"></i> VIII C News</div>
+              <h3 class="card-title">Foto Bersama Siswa Kelas VIII C dan Wali Kelas Rospenda Situmorang</h3>
+            </div>
+          </div>
+
+          <div class="card-slide">
+            <img src="images/2.jpeg" alt="Foto Kelas 2">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-chalkboard-user"></i> Kegiatan Belajar</div>
+              <h3 class="card-title">Suasana Belajar Mengajar yang Kondusif dan Penuh Semangat</h3>
+            </div>
+          </div>
+
+          <div class="card-slide">
+            <img src="images/3.jpeg" alt="Foto Kelas 3">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-heart"></i> Kebersamaan</div>
+              <h3 class="card-title">Momen Keakraban Siswa-Siswi VIII C SMP Negeri 2 Pangururan</h3>
+            </div>
+          </div>
+
+          <div class="card-slide">
+            <img src="images/4.jpeg" alt="Makan Bersama Makanan Sehat">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-utensils"></i> Jumat Sehat</div>
+              <h3 class="card-title">Kegiatan Jumat Pagi, Makan Bersama Makanan Sehat</h3>
+            </div>
+          </div>
+
+          <div class="card-slide">
+            <img src="images/5.jpeg" alt="Perayaan Ulang Tahun Wali Kelas">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-cake-candles"></i> Spesial Momen</div>
+              <h3 class="card-title">Perayaan Ulang Tahun Wali Kelas Rospenda Situmorang</h3>
+            </div>
+          </div>
+
+          <div class="card-slide">
+            <img src="images/6.jpeg" alt="Manggadong">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-bowl-rice"></i> Tradisi & Kebersamaan</div>
+              <h3 class="card-title">Manggadong</h3>
+            </div>
+          </div>
+
+          <div class="card-slide">
+            <img src="images/denah kelas.png" alt="Denah Kelas VIII C">
+            <div class="card-overlay">
+              <div class="card-badge"><i class="fa-solid fa-map-location-dot"></i> Tata Letak</div>
+              <h3 class="card-title">Denah Kelas VIII - C</h3>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="nav-arrow prev-arrow" id="prevSlide" aria-label="Sebelumnya">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="nav-arrow next-arrow" id="nextSlide" aria-label="Selanjutnya">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="dots-container" id="dotsContainer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFIL KELAS & MOTTO -->
+  <section id="profil">
+    <div class="container">
+      <div class="profil-grid">
+        <div class="profil-details reveal">
+          <div>
+            <div class="section-header">
+              <span class="section-badge">Identitas Kelas</span>
+              <h2 class="section-title">Profil Kelas VIII C</h2>
+            </div>
+            <p class="text-muted" style="color: var(--text-muted); margin-bottom: 2rem;">
+              Kelas VIII C merupakan salah satu pilar kebersamaan di SMP Negeri 2 Pangururan. Berada di bawah bimbingan guru yang berdedikasi tinggi, kelas ini dipersiapkan untuk mencetak pribadi yang cerdas dan berintegritas.
+            </p>
+          </div>
+          <div class="profile-info-list">
+            <div class="info-item tilt-card">
+              <div class="info-label">Tahun Ajaran</div>
+              <div class="info-value">2026/2027</div>
+            </div>
+            <div class="info-item tilt-card">
+              <div class="info-label">Wali Kelas</div>
+              <div class="info-value">Rospenda Situmorang, S.Pd</div>
+            </div>
+            <div class="info-item tilt-card">
+              <div class="info-label">Jumlah Siswa</div>
+              <div class="info-value">32 Orang</div>
+            </div>
+            <div class="info-item tilt-card">
+              <div class="info-label">Status</div>
+              <div class="info-value">Aktif & Terakreditasi</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="glass-card motto-card tilt-card reveal">
+          <div class="motto-label">Motto Kelas</div>
+          <blockquote class="motto-text">
+            "Bersatu dalam Kebersamaan, Berkarya dengan Integritas, Berprestasi untuk Masa Depan."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISI & MISI -->
+  <section id="visimisi">
+    <div class="container">
+      <div class="section-header text-center" style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-badge">Arah Langkah Kami</span>
+        <h2 class="section-title">Visi & Misi Kelas</h2>
+      </div>
+      <div class="visimisi-grid">
+        <div class="visi-card tilt-card reveal">
+          <span class="section-badge">VISI</span>
+          <p class="visi-text">
+            Mewujudkan komunitas belajar Kelas VIII C yang unggul dalam prestasi akademik dan non-akademik, berlandaskan kekeluargaan, disiplin tinggi, serta berakhlak mulia.
+          </p>
+        </div>
+        <div class="misi-list">
+          <div class="misi-item reveal">
+            <div class="misi-num">01</div>
+            <div class="misi-content">
+              Menumbuhkan budaya belajar mandiri, kritis, kolaboratif, serta selalu mengedepankan kejujuran akademik.
+            </div>
+          </div>
+          <div class="misi-item reveal">
+            <div class="misi-num">02</div>
+            <div class="misi-content">
+              Mengembangkan bakat kreatif siswa secara inklusif dan memupuk rasa saling menghargai antaranggota kelas.
+            </div>
+          </div>
+          <div class="misi-item reveal">
+            <div class="misi-num">03</div>
+            <div class="misi-content">
+              Membangun karakter siswa yang tangguh, disiplin terhadap aturan sekolah, dan peduli terhadap lingkungan sosial.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRUKTUR SEKOLAH -->
+  <section id="struktur">
+    <div class="container">
+      <div class="section-header text-center" style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-badge">Kepemimpinan</span>
+        <h2 class="section-title">Struktur Sekolah</h2>
+      </div>
+
+      <div class="struktur-row">
+        <div class="glass-card struktur-card tilt-card reveal">
+          <div class="struktur-icon-wrapper"><i class="fa-solid fa-user-tie"></i></div>
+          <div class="struktur-info">
+            <div class="struktur-role">Kepala Sekolah</div>
+            <h3 class="struktur-name">Herta Siallagan, S.Pd, M.M</h3>
+            <div class="struktur-nip">NIP. 19691123 199412 2 002</div>
+          </div>
+        </div>
+
+        <div class="glass-card struktur-card tilt-card reveal">
+          <div class="struktur-icon-wrapper"><i class="fa-solid fa-id-card-clip"></i></div>
+          <div class="struktur-info">
+            <div class="struktur-role">Wakil Kepala Sekolah Kurikulum</div>
+            <h3 class="struktur-name">Reky Bolendeau, S.Pd</h3>
+            <div class="struktur-nip">NIP. 19940213 201903 1 012</div>
+          </div>
+        </div>
+
+        <div class="glass-card struktur-card tilt-card reveal">
+          <div class="struktur-icon-wrapper"><i class="fa-solid fa-user-shield"></i></div>
+          <div class="struktur-info">
+            <div class="struktur-role">Wakil Kepala Sekolah Kesiswaan</div>
+            <h3 class="struktur-name">Alexsandro Silaen, S.Pd</h3>
+            <div class="struktur-nip">NIP. 19850405 201001 1 023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GURU MATA PELAJARAN -->
+  <section id="guru">
+    <div class="container">
+      <div class="section-header text-center" style="text-align: center; margin-bottom: 5rem;">
+        <span class="section-badge">Pengajar Terbaik</span>
+        <h2 class="section-title">Guru Mata Pelajaran</h2>
+      </div>
+      <div class="guru-grid" id="guru-grid-container">
+        <!-- Diisi secara dinamis oleh JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SISWA & DENAH TEMPAT DUDUK -->
+  <section id="siswa">
+    <div class="container">
+      <div class="section-header text-center" style="text-align: center; margin-bottom: 3rem;">
+        <span class="section-badge">Anggota Kelas</span>
+        <h2 class="section-title">Daftar Siswa & Denah Tempat Duduk</h2>
+      </div>
+
+      <!-- KONTAINER INI YANG PENTING UNTUK MENAMPILKAN DENAH MEJA -->
+      <div class="seating-grid" id="siswa-seating-container"></div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <div class="container">
+      <div class="glass-card reveal" style="padding: 4rem 3rem;">
+        <div class="kontak-wrapper">
+          <div class="kontak-info">
+            <div>
+              <span class="section-badge">Hubungi Kami</span>
+              <h2 class="section-title" style="margin-bottom: 1.2rem;">Informasi & Layanan</h2>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">
+                Silakan hubungi kami untuk koordinasi akademik, konsultasi orang tua siswa, atau informasi seputar kegiatan belajar mengajar Kelas VIII C.
+              </p>
+            </div>
+            
+            <div class="kontak-item">
+              <div class="kontak-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="kontak-text">
+                <h4>Alamat Lengkap</h4>
+                <p>Jl. Dr. Hadrianus Sinaga, Pangururan, Kabupaten Samosir, Sumatera Utara 22391</p>
+              </div>
+            </div>
+            
+            <div class="kontak-item">
+              <div class="kontak-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="kontak-text">
+                <h4>Email Resmi</h4>
+                <p>smpn2pangururan@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="kontak-actions">
+            <h4 style="font-size: 1.1rem; color: var(--text); font-weight: 700;">Saluran Komunikasi Cepat</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+              Terhubung langsung melalui media sosial & pesan instan resmi kami:
+            </p>
+            
+            <div class="social-btn-grid">
+              <a href="https://wa.me/6281264824801" target="_blank" rel="noopener noreferrer" class="btn-social btn-wa magnetic">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+
+              <a href="https://www.instagram.com/vendaborupudan" target="_blank" rel="noopener noreferrer" class="btn-social btn-ig magnetic">
+                <i class="fa-brands fa-instagram"></i> Instagram
+              </a>
+
+              <a href="https://www.facebook.com/share/19ASK4QYap/" target="_blank" rel="noopener noreferrer" class="btn-social btn-fb magnetic">
+                <i class="fa-brands fa-facebook-f"></i> Facebook
+              </a>
+
+              <a href="mailto:situmorangrospenda@gmail.com" class="btn-social btn-gmail magnetic">
+                <i class="fa-solid fa-paper-plane"></i> Kirim Gmail
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">SMP NEGERI 2 PANGURURAN</div>
+        <div class="footer-desc">
+          Website Resmi Kelas VIII C • Bersatu dalam Kebersamaan, Berkarya dengan Integritas, Berprestasi untuk Masa Depan.
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <span>Copyright © 2026.</span> Developed with futuristic standards. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="back-to-top magnetic" id="backToTopBtn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
